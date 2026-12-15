@@ -1,7 +1,7 @@
 {
   "affiliation": "cunef.edu",
   "url": "https://open.kattis.com/affiliations/cunef.edu",
-  "updated": "2026-12-07T18:43:59+00:00",
+  "updated": "2026-12-15T00:53:23+00:00",
   "snapshots": [
     {
       "date": "2026-07-22",
@@ -6379,6 +6379,711 @@
           "name": "Alejandro Ley Casas",
           "handle": "alejandro-ley-casas",
           "score": 23.6,
+          "solved": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "members": [
+        {
+          "rank": 1,
+          "name": "Jesús Pacheco Alonso",
+          "handle": "jesus-pacheco-alonso",
+          "score": 3991.0,
+          "solved": null
+        },
+        {
+          "rank": 2,
+          "name": "Paco Criado",
+          "handle": "francisco-criado",
+          "score": 2624.0,
+          "solved": null
+        },
+        {
+          "rank": 3,
+          "name": "Javier París",
+          "handle": "jparisu",
+          "score": 643.5,
+          "solved": null
+        },
+        {
+          "rank": 4,
+          "name": "Mario Fernandez Fernandez",
+          "handle": "mario-fernandez-fernandez",
+          "score": 589.7,
+          "solved": null
+        },
+        {
+          "rank": 5,
+          "name": "Alejandro Romeo",
+          "handle": "aromeoss",
+          "score": 455.3,
+          "solved": null
+        },
+        {
+          "rank": 6,
+          "name": "Pepe Capapé",
+          "handle": "pepe-capape",
+          "score": 333.8,
+          "solved": null
+        },
+        {
+          "rank": 7,
+          "name": "Giner Pavía, Juan",
+          "handle": "giner-pavia--juan",
+          "score": 246.7,
+          "solved": null
+        },
+        {
+          "rank": 8,
+          "name": "Alvaro Arias Mateache",
+          "handle": "alvaro-arias-mateache",
+          "score": 233.2,
+          "solved": null
+        },
+        {
+          "rank": 9,
+          "name": "Jorge Martinez",
+          "handle": "jorge-martinez1",
+          "score": 227.6,
+          "solved": null
+        },
+        {
+          "rank": 10,
+          "name": "David Ortega Lozano",
+          "handle": "david-ortega-lozano",
+          "score": 226.8,
+          "solved": null
+        },
+        {
+          "rank": 11,
+          "name": "Gonzalo Agustí",
+          "handle": "gonzalo-agusti",
+          "score": 212.8,
+          "solved": null
+        },
+        {
+          "rank": 12,
+          "name": "Jacobo Bascón Montalvo",
+          "handle": "jacobo-bascon-montalvo",
+          "score": 193.4,
+          "solved": null
+        },
+        {
+          "rank": 13,
+          "name": "Luis",
+          "handle": "luis.fernandez",
+          "score": 175.8,
+          "solved": null
+        },
+        {
+          "rank": 14,
+          "name": "Bosco",
+          "handle": "bosco1",
+          "score": 172.8,
+          "solved": null
+        },
+        {
+          "rank": 15,
+          "name": "Maria Espinosa Ruiz",
+          "handle": "mser",
+          "score": 172.6,
+          "solved": null
+        },
+        {
+          "rank": 16,
+          "name": "Joaquin García San Miguel",
+          "handle": "joaquin-garcia-san-miguel",
+          "score": 161.3,
+          "solved": null
+        },
+        {
+          "rank": 17,
+          "name": "Fernando Rebollar Alcaide",
+          "handle": "fernando-rebollar",
+          "score": 155.7,
+          "solved": null
+        },
+        {
+          "rank": 18,
+          "name": "Antonio Sánchez",
+          "handle": "antonioo.sanchezz",
+          "score": 151.4,
+          "solved": null
+        },
+        {
+          "rank": 19,
+          "name": "Pilar Martínez Abad",
+          "handle": "pilar-martinez-abad",
+          "score": 148.9,
+          "solved": null
+        },
+        {
+          "rank": 20,
+          "name": "Alicia Diego Fuentes",
+          "handle": "alicia-diego-fuentes",
+          "score": 136.5,
+          "solved": null
+        },
+        {
+          "rank": 21,
+          "name": "Lola Navarro M",
+          "handle": "lola-navarro-m",
+          "score": 135.6,
+          "solved": null
+        },
+        {
+          "rank": 22,
+          "name": "Martina Coronado",
+          "handle": "martina-coronado",
+          "score": 133.0,
+          "solved": null
+        },
+        {
+          "rank": 23,
+          "name": "Daniela",
+          "handle": "daniela-gonzalez-lucero",
+          "score": 131.7,
+          "solved": null
+        },
+        {
+          "rank": 24,
+          "name": "Gonzalo Delclaux",
+          "handle": "gonzalo-delclaux",
+          "score": 130.9,
+          "solved": null
+        },
+        {
+          "rank": 24,
+          "name": "Miguel Chicot",
+          "handle": "miguel-chicot",
+          "score": 130.9,
+          "solved": null
+        },
+        {
+          "rank": 26,
+          "name": "Germán Garoz Tarjuelo",
+          "handle": "garozt",
+          "score": 128.9,
+          "solved": null
+        },
+        {
+          "rank": 27,
+          "name": "María Muñoz",
+          "handle": "maria-munoz",
+          "score": 126.8,
+          "solved": null
+        },
+        {
+          "rank": 28,
+          "name": "Inés Corchado Hornedo",
+          "handle": "ines-corchado",
+          "score": 125.9,
+          "solved": null
+        },
+        {
+          "rank": 29,
+          "name": "Sofia Aguado Perez",
+          "handle": "sofia-aguado-perez",
+          "score": 123.6,
+          "solved": null
+        },
+        {
+          "rank": 30,
+          "name": "Amelia Fernández Gómez",
+          "handle": "amelia-fernandez-gomez1",
+          "score": 118.6,
+          "solved": null
+        },
+        {
+          "rank": 31,
+          "name": "David Méndez Martínez",
+          "handle": "david-mendez-martinez",
+          "score": 116.9,
+          "solved": null
+        },
+        {
+          "rank": 32,
+          "name": "Pablo Valcarce",
+          "handle": "pablo-valcarce",
+          "score": 113.3,
+          "solved": null
+        },
+        {
+          "rank": 33,
+          "name": "Ana Lopez Saleta",
+          "handle": "ana-lopez-saleta",
+          "score": 109.7,
+          "solved": null
+        },
+        {
+          "rank": 34,
+          "name": "Escribano Rodríguez, Mateo",
+          "handle": "escribano-rodriguez--mateo",
+          "score": 103.3,
+          "solved": null
+        },
+        {
+          "rank": 35,
+          "name": "Angel Tuñon Velasco",
+          "handle": "angel7",
+          "score": 101.7,
+          "solved": null
+        },
+        {
+          "rank": 36,
+          "name": "Jorge Martinez Cercadillo",
+          "handle": "jorge3",
+          "score": 99.5,
+          "solved": null
+        },
+        {
+          "rank": 37,
+          "name": "Jaime Renilla",
+          "handle": "jaime-renilla",
+          "score": 99.0,
+          "solved": null
+        },
+        {
+          "rank": 38,
+          "name": "Pedro Lozano González",
+          "handle": "lozano-gonzalez-pedro",
+          "score": 98.3,
+          "solved": null
+        },
+        {
+          "rank": 39,
+          "name": "Laura Travesí",
+          "handle": "laura-travesi",
+          "score": 97.3,
+          "solved": null
+        },
+        {
+          "rank": 39,
+          "name": "Michael Viertel",
+          "handle": "michael-viertel",
+          "score": 97.3,
+          "solved": null
+        },
+        {
+          "rank": 41,
+          "name": "Marcos Gonzalez Combalia",
+          "handle": "marcos-gonzalez-combalia",
+          "score": 96.8,
+          "solved": null
+        },
+        {
+          "rank": 42,
+          "name": "Jorge Sol Arce",
+          "handle": "jorge-sol-arce",
+          "score": 89.3,
+          "solved": null
+        },
+        {
+          "rank": 43,
+          "name": "Victor Hugo Pareja Galvañ",
+          "handle": "victor-hugo-pareja-galvan1",
+          "score": 87.5,
+          "solved": null
+        },
+        {
+          "rank": 44,
+          "name": "María Eugenia Galdón",
+          "handle": "maria-eugenia-galdon",
+          "score": 84.8,
+          "solved": null
+        },
+        {
+          "rank": 45,
+          "name": "Eco Sala Riolobos",
+          "handle": "eco-sala",
+          "score": 83.5,
+          "solved": null
+        },
+        {
+          "rank": 46,
+          "name": "Natalia Santamaría",
+          "handle": "natalia-santamaria-",
+          "score": 82.2,
+          "solved": null
+        },
+        {
+          "rank": 47,
+          "name": "Pablo Diaz Benito",
+          "handle": "pablo-diaz-benito",
+          "score": 81.8,
+          "solved": null
+        },
+        {
+          "rank": 48,
+          "name": "Antonio Orteu Gil",
+          "handle": "antonio-orteu-gil-",
+          "score": 81.0,
+          "solved": null
+        },
+        {
+          "rank": 49,
+          "name": "Pablo",
+          "handle": "pablomazzali",
+          "score": 79.8,
+          "solved": null
+        },
+        {
+          "rank": 50,
+          "name": "Aroa Bocos Otero",
+          "handle": "aroa-bocos-otero",
+          "score": 79.7,
+          "solved": null
+        },
+        {
+          "rank": 51,
+          "name": "Carolina Hervás",
+          "handle": "carolina-hervas-sienes",
+          "score": 78.1,
+          "solved": null
+        },
+        {
+          "rank": 52,
+          "name": "Alicia Gil Martínez",
+          "handle": "alicia-gil-martinez",
+          "score": 77.4,
+          "solved": null
+        },
+        {
+          "rank": 53,
+          "name": "Iago Romero Campaña",
+          "handle": "iago-romero-campana",
+          "score": 77.2,
+          "solved": null
+        },
+        {
+          "rank": 54,
+          "name": "Bárbara Prima Hines Moreda",
+          "handle": "barbara-prima-hines-moreda",
+          "score": 76.7,
+          "solved": null
+        },
+        {
+          "rank": 55,
+          "name": "Carlos Tabera Olalla",
+          "handle": "carlos-tabera-olalla",
+          "score": 76.5,
+          "solved": null
+        },
+        {
+          "rank": 56,
+          "name": "Blanca Celdrán Márquez",
+          "handle": "blancaceldranmarquez",
+          "score": 74.4,
+          "solved": null
+        },
+        {
+          "rank": 57,
+          "name": "Juan Bosco",
+          "handle": "bosco2",
+          "score": 71.7,
+          "solved": null
+        },
+        {
+          "rank": 57,
+          "name": "Pablo Bueno",
+          "handle": "pablo-bueno",
+          "score": 71.7,
+          "solved": null
+        },
+        {
+          "rank": 59,
+          "name": "Gabriel D’Urso",
+          "handle": "gabrieldurso",
+          "score": 70.8,
+          "solved": null
+        },
+        {
+          "rank": 60,
+          "name": "Manuel Martin",
+          "handle": "manuel-martin",
+          "score": 70.7,
+          "solved": null
+        },
+        {
+          "rank": 61,
+          "name": "Gabriel Escat",
+          "handle": "gabiescat",
+          "score": 70.4,
+          "solved": null
+        },
+        {
+          "rank": 62,
+          "name": "Gonzalo Mas",
+          "handle": "gonzaloomas",
+          "score": 69.0,
+          "solved": null
+        },
+        {
+          "rank": 63,
+          "name": "Miguel Taboada",
+          "handle": "miguel-taboada",
+          "score": 68.1,
+          "solved": null
+        },
+        {
+          "rank": 64,
+          "name": "Pablo Montesdeoca Simón",
+          "handle": "pablo-montesdeoca-simon",
+          "score": 67.8,
+          "solved": null
+        },
+        {
+          "rank": 65,
+          "name": "Gonzalo Martin Ovejero",
+          "handle": "gonzalo-martin",
+          "score": 67.5,
+          "solved": null
+        },
+        {
+          "rank": 66,
+          "name": "Jaime Dorronsoro Gómez",
+          "handle": "jaime-dorronsoro-gomez",
+          "score": 66.7,
+          "solved": null
+        },
+        {
+          "rank": 67,
+          "name": "Pablo Pérez Alcañiz",
+          "handle": "pablo-perez-alcaniz",
+          "score": 60.6,
+          "solved": null
+        },
+        {
+          "rank": 68,
+          "name": "NOELIA",
+          "handle": "noelia",
+          "score": 60.3,
+          "solved": null
+        },
+        {
+          "rank": 69,
+          "name": "Sergio Gavilanes",
+          "handle": "sergio-gavilanes",
+          "score": 59.9,
+          "solved": null
+        },
+        {
+          "rank": 70,
+          "name": "Ángela Medina",
+          "handle": "angela-medina",
+          "score": 59.6,
+          "solved": null
+        },
+        {
+          "rank": 71,
+          "name": "MARCOS HORNILLOS",
+          "handle": "marcos-hornillos",
+          "score": 59.1,
+          "solved": null
+        },
+        {
+          "rank": 72,
+          "name": "Inés",
+          "handle": "ines3",
+          "score": 52.3,
+          "solved": null
+        },
+        {
+          "rank": 73,
+          "name": "Marcos Llorente Martínez",
+          "handle": "marcos-llorente-martinez",
+          "score": 51.5,
+          "solved": null
+        },
+        {
+          "rank": 74,
+          "name": "luciaarguello",
+          "handle": "lucia-arguello-uribarrena",
+          "score": 46.7,
+          "solved": null
+        },
+        {
+          "rank": 75,
+          "name": "Nuria Valls Fernandez",
+          "handle": "nuria-valls-fernandez1",
+          "score": 46.4,
+          "solved": null
+        },
+        {
+          "rank": 76,
+          "name": "Mencía Marzal",
+          "handle": "mencia-marzal",
+          "score": 46.2,
+          "solved": null
+        },
+        {
+          "rank": 77,
+          "name": "Alejandro Barrière Román",
+          "handle": "alejandro-barriere-roman",
+          "score": 45.6,
+          "solved": null
+        },
+        {
+          "rank": 78,
+          "name": "Miguel Gonzalez-Grano de Oro Menendez",
+          "handle": "miguel-gonzalez-grano-de-oro-menendez",
+          "score": 43.6,
+          "solved": null
+        },
+        {
+          "rank": 79,
+          "name": "pablo",
+          "handle": "pablo4",
+          "score": 42.3,
+          "solved": null
+        },
+        {
+          "rank": 80,
+          "name": "Eduardo Aguilera",
+          "handle": "eduardo-aguilera",
+          "score": 41.6,
+          "solved": null
+        },
+        {
+          "rank": 81,
+          "name": "Blanca Diaz Capote",
+          "handle": "blanca-diaz-capote",
+          "score": 40.8,
+          "solved": null
+        },
+        {
+          "rank": 82,
+          "name": "Ana Cerezuela Perió",
+          "handle": "ana-cerezuela-perio",
+          "score": 40.5,
+          "solved": null
+        },
+        {
+          "rank": 83,
+          "name": "Silvia Martínez Moreno",
+          "handle": "silvia-martinez-moreno",
+          "score": 40.0,
+          "solved": null
+        },
+        {
+          "rank": 84,
+          "name": "García Sánchez, Gonzalo",
+          "handle": "garcia-sanchez--gonzalo",
+          "score": 39.4,
+          "solved": null
+        },
+        {
+          "rank": 85,
+          "name": "Juan Figueroa Losana",
+          "handle": "juan-figueroa-losana",
+          "score": 36.4,
+          "solved": null
+        },
+        {
+          "rank": 86,
+          "name": "María",
+          "handle": "maria8",
+          "score": 35.6,
+          "solved": null
+        },
+        {
+          "rank": 87,
+          "name": "Mariano",
+          "handle": "mariano2",
+          "score": 35.5,
+          "solved": null
+        },
+        {
+          "rank": 88,
+          "name": "Paula Sánchez Ruiz",
+          "handle": "paula-sanchez-ruiz",
+          "score": 35.3,
+          "solved": null
+        },
+        {
+          "rank": 89,
+          "name": "Fernando Centeno",
+          "handle": "fernando-centeno",
+          "score": 34.3,
+          "solved": null
+        },
+        {
+          "rank": 90,
+          "name": "Miguel Onrubia",
+          "handle": "miguel-onrubia",
+          "score": 33.9,
+          "solved": null
+        },
+        {
+          "rank": 91,
+          "name": "Jaime González Sacristán",
+          "handle": "jaime-gonzalez-sacristan",
+          "score": 33.6,
+          "solved": null
+        },
+        {
+          "rank": 92,
+          "name": "MarcoCR 06",
+          "handle": "marcocr-06",
+          "score": 32.3,
+          "solved": null
+        },
+        {
+          "rank": 93,
+          "name": "Víctor Álvarez",
+          "handle": "victor-",
+          "score": 29.3,
+          "solved": null
+        },
+        {
+          "rank": 94,
+          "name": "Luca Scotti",
+          "handle": "luca-scotti",
+          "score": 29.1,
+          "solved": null
+        },
+        {
+          "rank": 95,
+          "name": "Luis del Río",
+          "handle": "luis-del-rio1",
+          "score": 28.9,
+          "solved": null
+        },
+        {
+          "rank": 96,
+          "name": "MIGUEL LÓPEZ",
+          "handle": "miguel-lopez1",
+          "score": 28.8,
+          "solved": null
+        },
+        {
+          "rank": 97,
+          "name": "Izan Barona Millán",
+          "handle": "izan-barona",
+          "score": 27.9,
+          "solved": null
+        },
+        {
+          "rank": 98,
+          "name": "Pablo Centeno",
+          "handle": "pablo-centeno",
+          "score": 26.9,
+          "solved": null
+        },
+        {
+          "rank": 99,
+          "name": "Pelayo Otero-Novas Gómez",
+          "handle": "pelayo-otero-novas-gomez",
+          "score": 25.5,
+          "solved": null
+        },
+        {
+          "rank": 100,
+          "name": "Alejandro Ley Casas",
+          "handle": "alejandro-ley-casas",
+          "score": 23.5,
           "solved": null
         }
       ]
